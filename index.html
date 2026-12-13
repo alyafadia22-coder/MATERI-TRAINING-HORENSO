@@ -142,7 +142,19 @@ footer{background:linear-gradient(120deg,#527fa8,#315d83)!important}
 .abnormality-step{position:relative;width:min(100%,720px);padding:16px 18px 14px 64px;border:1px solid #c9dced;border-radius:15px;background:#f4f9fe;box-shadow:0 5px 14px #42698a12}
 .abnormality-step>span{position:absolute;left:17px;top:17px;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:#638fb6;color:white;font-weight:900}
 .abnormality-step b{color:#315777}.abnormality-step p{margin:5px 0 0;color:#496781}.abnormality-arrow{font-size:1.5rem;font-weight:900;color:#638fb6;line-height:1}
-.abnormality-impact{background:#e6f3ed;border-color:#b7d9c8}.abnormality-impact>span{background:#39846c}</style><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script></head>
+.abnormality-impact{background:#e6f3ed;border-color:#b7d9c8}.abnormality-impact>span{background:#39846c}
+.home-lead{font-size:1.08rem;line-height:1.75;color:#405d75}
+.communication-chain{display:flex;align-items:stretch;gap:8px;margin:22px 0 12px}
+.chain-step{position:relative;flex:1;min-width:0;text-align:center;padding:18px 10px 14px;border:1px solid #d6e2eb;border-radius:16px;background:#f7fafc;box-shadow:0 5px 14px #294b6b0d}
+.chain-number{display:grid;place-items:center;width:38px;height:38px;margin:0 auto 8px;border-radius:50%;background:#688aa5;color:#fff;font-weight:900;font-size:1.05rem}
+.chain-symbol{font-size:2rem;margin-bottom:6px}.chain-step b{display:block;font-size:.83rem;letter-spacing:.025em;color:#36536d}.chain-step p{font-size:.78rem;line-height:1.45;margin:7px 0 0;color:#5d7182}
+.chain-arrow{align-self:center;color:#8095a7;font-size:1.35rem;font-weight:900;flex:0 0 auto}
+.chain-abnormal .chain-number{background:#cf777c}.chain-silent .chain-number{background:#d2a15d}.chain-misunderstand .chain-number{background:#70849a}.chain-delay .chain-number{background:#65aeb3}.chain-impact .chain-number{background:#7f9294}
+.chain-abnormal{background:#fff8f7}.chain-silent{background:#fffbf4}.chain-impact{background:#f3f7f6}
+.chain-caption{text-align:center;color:#62798d;font-size:.9rem;font-style:italic;margin:12px 0 22px}
+.home-message{margin:20px 0}.home-message p{margin-bottom:0}.home-horenso{margin:16px 0}
+@media(max-width:760px){.communication-chain{display:grid;grid-template-columns:1fr;gap:7px}.chain-step{display:grid;grid-template-columns:42px 42px 1fr;align-items:center;text-align:left;column-gap:10px;padding:12px}.chain-number{grid-row:1/3;margin:0}.chain-symbol{grid-row:1/3;margin:0;font-size:1.65rem}.chain-step b{align-self:end}.chain-step p{margin:2px 0 0}.chain-arrow{transform:rotate(90deg);justify-self:center;line-height:1;font-size:1.1rem}}
+</style><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script></head>
 <body>
 <header><nav><div class="brand">HORENSO • SHARING KNOWLEDGE</div><span class="pill">Pembelajaran Interaktif</span></nav>
 <div class="hero"><span class="pill">SHARING KNOWLEDGE • HORENSO</span><h1>Informasi tepat.<br>Koordinasi cepat.<br>Pengiriman terkendali.</h1><p>Pelajari Ho–Ren–So melalui situasi nyata perusahaan trucking: pengemudi, operasional, perencana transportasi, layanan pelanggan, dan pelanggan penerima layanan.</p><div class="hero-actions"><button class="gold" onclick="showTab('pre')">Mulai Tes Awal</button><button class="secondary" onclick="showTab('materi')">Jelajahi Materi</button></div></div></header>
@@ -151,19 +163,30 @@ footer{background:linear-gradient(120deg,#527fa8,#315d83)!important}
 <nav class="tabs" aria-label="Menu pembelajaran">
 <button class="active" data-tab="home" onclick="showTab('home')">Beranda</button><button data-tab="pre" onclick="showTab('pre')">Tes Awal</button><button data-tab="materi" onclick="showTab('materi')">Materi HO</button><button data-tab="ren" onclick="showTab('ren')">Materi REN</button><button data-tab="so" onclick="showTab('so')">Materi SO</button><button data-tab="praktik" onclick="showTab('praktik')">Teknik & Praktik</button><button data-tab="komunikasi" onclick="showTab('komunikasi')">Keterampilan Komunikasi</button><button data-tab="dampak" onclick="showTab('dampak')">Dampak & Video</button><button data-tab="post" onclick="showTab('post')">Tes Akhir</button><button data-tab="hasil" onclick="showTab('hasil')">Hasil Saya</button><button data-tab="admin" onclick="showTab('admin')">Admin</button>
 </nav>
-<section id="home" class="tab panel"><div class="kicker">Mengapa komunikasi penting?</div>
-<h2>Komunikasi adalah kunci saat terjadi abnormality</h2>
-<p>Dalam kegiatan trucking, perjalanan tidak selalu berjalan sesuai rencana. Kendaraan dapat mengalami kerusakan, terjadi kemacetan, kondisi muatan berubah, lokasi pelanggan sulit diakses, atau perkiraan waktu tiba bergeser. Kondisi yang menyimpang dari standar atau rencana kerja disebut <b>abnormality</b>.</p>
-<p>Abnormality yang tidak segera dikomunikasikan dapat berkembang menjadi masalah lebih besar. Pengemudi mungkin sudah mengetahui kendala, tetapi tim operasional belum tentu mengetahuinya. Tanpa informasi, bantuan tidak segera disiapkan, pelanggan tidak mendapat kabar, dan dampaknya dapat merambat hingga mengganggu kegiatan pelanggan serta meningkatkan biaya perusahaan.</p>
-<h3>Alur abnormality: dari masalah hingga tindakan</h3>
-<div class="abnormality-flow">
-<div class="abnormality-step"><span>1</span><b>ABNORMALITY TERJADI</b><p>Contoh: truk mogok, ban bocor, kemacetan, atau muatan bermasalah.</p></div><div class="abnormality-arrow">↓</div>
-<div class="abnormality-step"><span>2</span><b>HO — LAPORKAN</b><p>Pengemudi menyampaikan fakta, lokasi, waktu, kondisi kendaraan atau muatan, dan perkiraan dampak.</p></div><div class="abnormality-arrow">↓</div>
-<div class="abnormality-step"><span>3</span><b>REN — INFORMASIKAN</b><p>Tim operasional meneruskan informasi kepada pihak terkait agar semua memahami kondisi terbaru.</p></div><div class="abnormality-arrow">↓</div>
-<div class="abnormality-step"><span>4</span><b>SO — KONSULTASIKAN</b><p>Tim berdiskusi dengan atasan atau pihak berwenang untuk memilih tindakan penanganan.</p></div><div class="abnormality-arrow">↓</div>
-<div class="abnormality-step abnormality-impact"><span>5</span><b>DAMPAK DAPAT DIKENDALIKAN</b><p>Bantuan, armada pengganti, perubahan rute, atau penyesuaian jadwal dapat diputuskan lebih cepat.</p></div></div>
-<div class="accent"><b>Inti pembelajaran:</b><p>Abnormality mungkin tidak selalu dapat dicegah, tetapi dampaknya dapat dikendalikan jika informasi disampaikan dengan cepat, tepat, dan lengkap. Komunikasi membantu perusahaan mengambil tindakan sebelum masalah berkembang.</p></div>
-<button onclick="showTab('pre')">Kerjakan Tes Awal →</button></section>
+<section id="home" class="tab panel">
+<div class="kicker">Pengantar • Mengapa komunikasi penting?</div>
+<h2>Mengapa komunikasi penting di tempat kerja?</h2>
+<p class="home-lead">Di tempat kerja, masalah tidak selalu muncul karena seseorang tidak mampu mengerjakan pekerjaannya. Masalah juga dapat muncul ketika kondisi berubah, tetapi informasi tidak disampaikan, tidak dipahami dengan benar, atau terlambat ditindaklanjuti.</p>
+<h3>Bagaimana masalah berkembang ketika komunikasi terputus?</h3>
+<div class="communication-chain">
+<div class="chain-step chain-abnormal"><span class="chain-number">1</span><div class="chain-symbol">⚠️</div><b>ABNORMALITY</b><p>Kondisi berubah atau muncul kendala.</p></div><div class="chain-arrow">→</div>
+<div class="chain-step chain-silent"><span class="chain-number">2</span><div class="chain-symbol">🤐</div><b>DIAM</b><p>Tidak melapor atau tidak ada informasi.</p></div><div class="chain-arrow">→</div>
+<div class="chain-step chain-misunderstand"><span class="chain-number">3</span><div class="chain-symbol">❓</div><b>SALAH PAHAM</b><p>Informasi tidak jelas atau tidak lengkap.</p></div><div class="chain-arrow">→</div>
+<div class="chain-step chain-delay"><span class="chain-number">4</span><div class="chain-symbol">⏰</div><b>TERLAMBAT</b><p>Keputusan dan tindakan terlambat.</p></div><div class="chain-arrow">→</div>
+<div class="chain-step chain-impact"><span class="chain-number">5</span><div class="chain-symbol">📉</div><b>DAMPAK / MASALAH</b><p>Kinerja terganggu, pekerjaan tertunda, biaya meningkat.</p></div>
+</div>
+<p class="chain-caption">Satu kondisi abnormal dapat berkembang menjadi masalah yang lebih besar jika informasi berhenti di tengah proses.</p>
+<div class="accent home-message"><b>Komunikasi (HORENSO) menjaga informasi tetap bergerak.</b><p>Dengan melapor, menginformasikan, dan berkonsultasi, kita memutus rantai masalah sebelum dampaknya meluas.</p></div>
+<h3>Komunikasi efektif bukan sekadar “bisa berbicara”</h3>
+<p>Komunikasi yang efektif berarti <b>informasi yang dibutuhkan dapat diterima, dipahami, dan ditindaklanjuti oleh orang yang tepat</b>. Karena itu, setiap orang perlu memastikan pesan disampaikan dengan jelas, kepada pihak yang berkepentingan, dan pada waktu yang tepat.</p>
+<div class="grid home-horenso">
+<div class="tile"><div class="emoji">📢</div><h3>HO — Laporkan</h3><p>Sampaikan kondisi atau penyimpangan berdasarkan fakta, secepatnya.</p></div>
+<div class="tile"><div class="emoji">🔔</div><h3>REN — Informasikan</h3><p>Pastikan pihak terkait menerima pembaruan yang jelas dan lengkap.</p></div>
+<div class="tile"><div class="emoji">🤝</div><h3>SO — Konsultasikan</h3><p>Diskusikan kendala dan pilihan tindakan dengan pihak yang berwenang.</p></div>
+</div>
+<p class="muted">Contoh dalam kegiatan trucking: ketika truk mengalami kerusakan, pengemudi segera melapor; tim operasional menyampaikan informasi kepada pihak terkait; kemudian tim berkonsultasi untuk menentukan bantuan dan memberi kabar kepada pelanggan.</p>
+<button onclick="showTab('pre')">Kerjakan Tes Awal →</button>
+</section>
 <section id="pre" class="tab panel hidden"><div class="kicker">Evaluasi awal</div><h2>Tes Awal Ho–Ren–So</h2><p class="muted">Isi identitas yang sama pada Tes Awal dan Tes Akhir agar perkembangan pemahaman dapat dibandingkan. Terdiri dari 10 soal pilihan ganda.</p>
 <div class="grid"><div><label for="preName">Nama peserta</label><input id="preName" placeholder="Nama lengkap"></div><div><label for="preId">ID Karyawan</label><input id="preId" placeholder="Nomor ID karyawan"></div><div><label for="preTeam">Divisi / Bagian</label><input id="preTeam" placeholder="Contoh: Pengemudi / Operasional"></div></div>
 <div id="preQs"></div><button onclick="grade('pre')">Kirim Tes Awal</button><div id="preResult" class="result hidden"></div></section>
