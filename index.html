@@ -154,6 +154,20 @@ footer{background:linear-gradient(120deg,#527fa8,#315d83)!important}
 .chain-caption{text-align:center;color:#62798d;font-size:.9rem;font-style:italic;margin:12px 0 22px}
 .home-message{margin:20px 0}.home-message p{margin-bottom:0}.home-horenso{margin:16px 0}
 @media(max-width:760px){.communication-chain{display:grid;grid-template-columns:1fr;gap:7px}.chain-step{display:grid;grid-template-columns:42px 42px 1fr;align-items:center;text-align:left;column-gap:10px;padding:12px}.chain-number{grid-row:1/3;margin:0}.chain-symbol{grid-row:1/3;margin:0;font-size:1.65rem}.chain-step b{align-self:end}.chain-step p{margin:2px 0 0}.chain-arrow{transform:rotate(90deg);justify-self:center;line-height:1;font-size:1.1rem}}
+
+.communication-illustration{display:flex;flex-direction:column;align-items:stretch;background:#fff}
+.communication-illustration svg{width:100%;height:auto;flex:0 0 auto}
+.communication-detail{padding:15px 16px 17px;background:#fff;flex:1}
+.communication-detail>b{display:block;font-size:.82rem;letter-spacing:.035em;color:#315777;margin-bottom:9px}
+.communication-detail p{font-size:.88rem;line-height:1.55;color:#50677b;margin:7px 0}
+.communication-detail p strong{color:#304e68}
+.communication-detail .communication-result{padding:9px 10px;border-radius:9px;background:#edf5f8;color:#355c73}
+.communication-illustration.assertive-art .communication-detail{border-top:4px solid #5b9c83}
+.communication-illustration.nonassertive-art .communication-detail{border-top:4px solid #d2a15d}
+.communication-illustration.aggressive-art .communication-detail{border-top:4px solid #c66f72}
+.communication-key{margin:18px 0;padding:16px 18px;border-radius:14px;background:#f1f6fa;border:1px solid #d4e2ec}
+.communication-key>b{color:#315777}.communication-key p{margin:7px 0;color:#4c6478}
+@media(max-width:700px){.communication-detail{padding:13px}.communication-detail p{font-size:.9rem}}
 </style><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script></head>
 <body>
 <header><nav><div class="brand">HORENSO • SHARING KNOWLEDGE</div><span class="pill">Pembelajaran Interaktif</span></nav>
@@ -219,7 +233,7 @@ footer{background:linear-gradient(120deg,#527fa8,#315d83)!important}
 <path d="M111 48q0-19 20-19h58q20 0 20 19v23q0 18-20 18h-25l-17 13V89h-16q-20 0-20-18z" fill="#fff" stroke="#79a9cb" stroke-width="3"/>
 <path d="M137 56h47" stroke="#6798bc" stroke-width="4" stroke-linecap="round"/><path d="M137 68h31" stroke="#6798bc" stroke-width="4" stroke-linecap="round"/>
 <path d="M118 127q42 25 84 0" fill="none" stroke="#5b9c83" stroke-width="5" stroke-linecap="round"/><path d="M194 121l9 7-10 7" fill="none" stroke="#5b9c83" stroke-width="4" stroke-linecap="round"/>
-</svg></div>
+</svg><div class="communication-detail"><b>ASERTIF • TEGAS DAN MENGHARGAI</b><p><strong>Yang terlihat:</strong> kedua rekan saling berbicara dan mendengarkan.</p><p><strong>Contoh ucapan:</strong> “Unit 08 mengalami kendala ban di KM 42. Perkiraan tiba mundur satu jam. Mohon arahan untuk bantuan teknis atau armada pengganti.”</p><p class="communication-result"><strong>Hasil:</strong> fakta jelas, kebutuhan bantuan tersampaikan, dan solusi bisa disepakati.</p></div></div>
 <div class="communication-illustration nonassertive-art" role="img" aria-label="Ilustrasi pekerja yang ragu menyampaikan masalah">
 <svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg">
 <rect width="320" height="190" rx="18" fill="#f1f0e8"/>
@@ -229,7 +243,7 @@ footer{background:linear-gradient(120deg,#527fa8,#315d83)!important}
 <circle cx="236" cy="47" r="3.5" fill="#9d927f"/><circle cx="251" cy="47" r="3.5" fill="#9d927f"/><circle cx="266" cy="47" r="3.5" fill="#9d927f"/>
 <path d="M115 118q-18 12-22 31M205 118q18 12 22 31" stroke="#71859a" stroke-width="5" stroke-linecap="round"/>
 <path d="M139 84q21 13 42 0" fill="none" stroke="#b77968" stroke-width="3" stroke-linecap="round"/>
-</svg></div>
+</svg><div class="communication-detail"><b>NONASERTIF • DIAM ATAU RAGU</b><p><strong>Yang terlihat:</strong> pekerja ingin menyampaikan sesuatu, tetapi memilih diam atau menunda.</p><p><strong>Contoh ucapan:</strong> “Tidak apa-apa, saya coba atasi sendiri,” padahal kendaraan membutuhkan bantuan.</p><p class="communication-result"><strong>Risiko:</strong> laporan terlambat, tim tidak mengetahui masalah, dan bantuan tidak segera disiapkan.</p><p><strong>Perbaiki menjadi:</strong> “Saya mengalami kendala kendaraan dan membutuhkan bantuan. Berikut lokasi serta kondisi unit.”</p></div></div>
 <div class="communication-illustration aggressive-art" role="img" aria-label="Ilustrasi pekerja berbicara dengan nada marah dan menunjuk rekan kerja">
 <svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg">
 <rect width="320" height="190" rx="18" fill="#f9e9e8"/>
@@ -239,8 +253,9 @@ footer{background:linear-gradient(120deg,#527fa8,#315d83)!important}
 <path d="M111 90l56-15" stroke="#c66f72" stroke-width="7" stroke-linecap="round"/><path d="M158 67l15 8-12 12" fill="none" stroke="#c66f72" stroke-width="6" stroke-linecap="round"/>
 <path d="M171 36q0-15 16-15h78q16 0 16 15v25q0 15-16 15h-29l-15 13V76h-34q-16 0-16-15z" fill="#fff" stroke="#d88a8a" stroke-width="3"/>
 <path d="M193 44h53" stroke="#c66f72" stroke-width="5" stroke-linecap="round"/><path d="M193 57h36" stroke="#c66f72" stroke-width="5" stroke-linecap="round"/>
-</svg></div>
+</svg><div class="communication-detail"><b>AGRESIF • MENYERANG DAN MENYALAHKAN</b><p><strong>Yang terlihat:</strong> pekerja menyampaikan pesan dengan nada keras, menyudutkan, atau menunjuk orang lain.</p><p><strong>Contoh ucapan:</strong> “Kalian tidak becus mengatur jadwal! Ini semua salah kalian!”</p><p class="communication-result"><strong>Risiko:</strong> rekan kerja defensif, hubungan memburuk, dan fokus bergeser dari solusi menjadi saling menyalahkan.</p><p><strong>Perbaiki menjadi:</strong> “Pengiriman diperkirakan terlambat. Mari kita periksa penyebabnya dan tentukan langkah penanganan.”</p></div></div>
 </div>
+<div class="communication-key"><b>Cara cepat membedakannya</b><p><strong>Asertif:</strong> menyampaikan fakta dan kebutuhan dengan jelas serta menghargai orang lain.</p><p><strong>Nonasertif:</strong> menahan informasi atau kebutuhan sehingga masalah tidak segera diketahui.</p><p><strong>Agresif:</strong> menyampaikan pesan dengan menyerang atau menyalahkan sehingga kerja sama terganggu.</p></div>
 <div class="grid">
 <div class="tile"><span class="tag">ASERTIF</span><h3>Tegas dan saling menghargai</h3><p>Menyampaikan fakta, kebutuhan, pendapat, atau keberatan secara jujur dan jelas tanpa merendahkan atau mengancam orang lain. Tetap terbuka untuk mendengar dan mencari solusi bersama.</p><p><b>Contoh:</b> “Unit 08 mengalami kendala ban di KM 42. Perkiraan waktu tiba mundur sekitar satu jam. Mohon arahan untuk bantuan teknis atau armada pengganti agar jadwal pelanggan dapat segera disesuaikan.”</p><p><b>Dampak:</b> masalah lebih cepat dipahami, koordinasi berjalan, dan keputusan dapat diambil berdasarkan fakta.</p></div>
 <div class="tile"><span class="tag">NONASERTIF</span><h3>Tidak berani menyampaikan kebutuhan</h3><p>Cenderung diam, menghindari pembicaraan, menyetujui sesuatu meskipun keberatan, atau menahan informasi karena takut disalahkan. Akibatnya, informasi penting bisa terlambat disampaikan.</p><p><b>Contoh:</b> Pengemudi mengetahui truk mengalami masalah, tetapi memilih diam karena takut dimarahi dan berharap kendaraan tetap bisa berjalan.</p><p><b>Dampak:</b> tim operasional terlambat mengetahui masalah, bantuan terlambat disiapkan, dan risiko keterlambatan pengiriman meningkat.</p></div>
