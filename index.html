@@ -67,6 +67,53 @@ footer{background:linear-gradient(120deg,#10142d,#29265f)!important}
 .tag,.step{background:#37335f!important;color:#e8e4ff!important}
 .notice{background:#342d48!important;color:#ffe6b4!important}
 ::selection{background:#7869d9;color:#fff}
+
+/* FINAL OVERRIDE: tema biru soft */
+:root{--ink:#23415f;--green:#6d9fc8;--mint:#dcecf8;--gold:#f1c979;--paper:#eaf3fb;--muted:#617b94;--line:#c9dced;--white:#eaf3fb;--red:#b85f68}
+html,body{background:#eaf3fb!important;color:#23415f!important}
+body{background:linear-gradient(145deg,#edf6fd,#dcebf8 58%,#eaf3fb)!important}
+header{background:linear-gradient(120deg,#527fa8,#83afd2 58%,#b4d2e8)!important;color:#fff!important}
+.hero p{color:#f2f8fd!important}
+main{background:transparent!important}
+.panel,.tile,.sim,.scene-status,.result,.notice{background:#f4f9fe!important;color:#23415f!important;border:1px solid #c9dced!important;box-shadow:0 8px 24px #527fa81a!important}
+.panel h1,.panel h2,.panel h3,.panel p,.panel b,.panel strong,.panel label,.q p{color:#294b6b!important}
+.kicker{color:#5e91bc!important}
+.tabs button{background:#d9eaf7!important;color:#315777!important;border-color:#c1d9eb!important}
+.tabs button.active{background:#638fb6!important;color:#fff!important}
+button,.btn{background:#638fb6!important;color:#fff!important}
+button.gold{background:#f1c979!important;color:#4e432c!important}
+button.secondary,.btn.secondary{background:#e3eff9!important;color:#315777!important;border:1px solid #bfd5e8!important}
+input,select,textarea{background:#f8fbfe!important;color:#294b6b!important;border-color:#bfd5e8!important}
+input::placeholder{color:#829bb2!important}
+footer{background:linear-gradient(120deg,#527fa8,#315d83)!important}
+.progress{background:#d3e5f3!important}
+.progress span{background:#75a9d2!important}
+.truck-scene{background:#e6f1fa!important;border-color:#bfd5e8!important}
+.scene-sky{background:linear-gradient(#d8edfc 0 62%,#b8d7c2 62% 100%)!important}
+.tag,.step{background:#dcecf8!important;color:#315777!important}
+.notice{background:#e1effa!important;color:#315777!important}
+::selection{background:#8db9dc;color:#173b5b}
+
+
+.video-visuals{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0 4px}
+.visual-stage{overflow:hidden;border-radius:18px;border:1px solid #bfd5e8;background:#dcecf8;box-shadow:0 10px 26px #42698a20}
+.visual-stage svg{display:block;width:100%;height:auto}
+.visual-truck{animation:truckShake 1.8s ease-in-out infinite}
+.visual-alert{transform-origin:330px 100px;animation:alertPulse 1.2s ease-in-out infinite}
+.visual-money{transform-box:fill-box;transform-origin:center;animation:moneyFloat 2s ease-in-out infinite}
+.loss-chart{stroke-dasharray:110;animation:chartDraw 2.5s linear infinite}
+.talk-phone{transform-box:fill-box;transform-origin:center;animation:phonePulse 1.8s ease-in-out infinite}
+.talk-bubble{animation:bubbleFloat 2.4s ease-in-out infinite}
+.talk-wave{stroke-dasharray:12 8;animation:waveMove 1s linear infinite}
+@keyframes truckShake{0%,100%{transform:translate(110px,165px) rotate(0)}25%{transform:translate(110px,162px) rotate(-1deg)}75%{transform:translate(110px,166px) rotate(1deg)}}
+@keyframes alertPulse{0%,100%{opacity:.65;transform:scale(.94)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes moneyFloat{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes chartDraw{0%{stroke-dashoffset:110}100%{stroke-dashoffset:0}}
+@keyframes phonePulse{0%,100%{scale:1}50%{scale:1.06}}
+@keyframes bubbleFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes waveMove{to{stroke-dashoffset:-40}}
+@media(max-width:700px){.video-visuals{grid-template-columns:1fr}}
+
 </style><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script></head>
 <body>
 <header><nav><div class="brand">HORENSO • PELATIHAN LOGISTIK</div><span class="pill">Pembelajaran Interaktif</span></nav>
@@ -100,36 +147,36 @@ footer{background:linear-gradient(120deg,#10142d,#29265f)!important}
 <div class="sim"><h3>Mini simulasi keputusan</h3><p>Truk mengalami kerusakan di perjalanan menuju lokasi pelanggan. Jika pengiriman terlambat, material tidak tersedia saat dibutuhkan dan jadwal produksi pelanggan dapat tertunda. Apa tindakan awal yang paling tepat?</p><div id="scenario"><label class="option"><input type="radio" name="scenario" value="a"> Menunggu sampai akhir giliran kerja lalu membuat laporan.</label><label class="option"><input type="radio" name="scenario" value="b"> Segera lapor kepada tim operasional atau atasan dengan lokasi, kondisi unit, muatan, estimasi waktu tiba terbaru dan potensi dampak ke produksi pelanggan; koordinasikan armada pengganti/mitigasi dan pembaruan pelanggan.</label><label class="option"><input type="radio" name="scenario" value="c"> Mengalihkan truk dan mengubah jadwal tanpa memberi tahu siapa pun.</label><button onclick="checkScenario()">Periksa jawaban</button><p id="scenarioFeedback"></p></div></div>
 </section>
 <section id="dampak" class="tab panel hidden"><div class="kicker">Risiko operasional</div><h2>Dampak terhadap perusahaan angkutan truk</h2><p>Komunikasi Ho–Ren–So yang tidak berjalan berdampak langsung pada produktivitas armada, biaya operasional, pencapaian standar layanan, kualitas layanan, dan keberlangsungan kontrak pelanggan.</p><div class="grid"><div class="tile"><div class="emoji">⏱️</div><h3>Keterlambatan membesar</h3><p>Operasional terlambat menyiapkan armada pengganti atau rute alternatif. Pelanggan tidak sempat menyesuaikan pasokan material sehingga jadwal produksi berisiko tertunda.</p></div><div class="tile"><div class="emoji">📦</div><h3>Muatan hilang/rusak tidak tertangani</h3><p>Informasi kerusakan kendaraan, posisi armada, kondisi muatan, dan status perjalanan tidak tercatat dengan benar. Perusahaan kesulitan melakukan pelacakan, investigasi insiden, verifikasi bukti serah terima barang, penanganan klaim, dan evaluasi kinerja operasional.</p></div><div class="tile"><div class="emoji">🔀</div><h3>Salah koordinasi</h3><p>Pengemudi, operasional, perencana transportasi, dan layanan pelanggan menyampaikan status berbeda. Pelanggan menerima informasi yang tidak konsisten dan sulit menyiapkan jadwal penerimaan material pelanggan.</p></div><div class="tile"><div class="emoji">💸</div><h3>Biaya operasional meningkat</h3><p>Biaya lembur pengemudi, konsumsi BBM, ritase ulang, perjalanan kosong, biaya tol, biaya perbaikan, mobilisasi armada pengganti, penalti standar layanan, klaim muatan, dan biaya penanganan komplain meningkat. Margin per trip dan profitabilitas perusahaan trucking dapat menurun.</p></div><div class="tile"><div class="emoji">🛡️</div><h3>Risiko keselamatan dan kepatuhan</h3><p>Insiden keselamatan, kerusakan unit, dan pelanggaran aturan kerja perusahaan terlambat ditangani. Risiko kecelakaan lanjutan, waktu kendaraan tidak beroperasi armada, biaya perbaikan, klaim, dan gangguan layanan meningkat.</p></div><div class="tile"><div class="emoji">⭐</div><h3>Kepercayaan pelanggan turun</h3><p>Pelanggan menilai perusahaan trucking tidak andal karena pengiriman tidak sesuai komitmen, informasi status tidak akurat, dan penanganan kendala lambat. Dampaknya dapat berupa komplain berulang, penurunan skor vendor, pengurangan volume order, tidak diperpanjangnya kontrak, hingga kehilangan pelanggan.</p></div></div>
-<h3>Animasi: dampak jika Ho–Ren–So tidak dilakukan</h3>
-<p>Animasi ini menunjukkan bagaimana masalah kecil di perjalanan bisa menjadi kerugian besar ketika pengemudi tidak melapor, tim tidak saling memberi kabar, dan keputusan tidak dibicarakan.</p>
-<div class="sim"><div class="kicker">Animasi bergerak • Akibat komunikasi yang buruk</div><div class="truck-scene" id="truckScene"><div class="scene-sky"><span class="cloud cloud-a">☁</span><span class="cloud cloud-b">☁</span><div class="factory"><span>🏭</span><small>lokasi pelanggan</small></div><div class="road"><div class="road-line"></div><div class="truck-motion" id="truckMotion"><div class="truck-icon">🚛</div><span class="wheel wheel-one"></span><span class="wheel wheel-two"></span></div></div><div class="route-point point-start">GARASI ARMADA</div><div class="route-point point-end">PELANGGAN</div></div><div class="scene-status"><span class="tag" id="sceneTag">AWAL KEJADIAN</span><h3 id="sceneTitle">Truk berangkat mengirim barang</h3><p id="sceneText">Pengemudi membawa muatan menuju lokasi pelanggan sesuai jadwal pengiriman.</p></div></div>
-<div class="impact-visuals">
-  <div class="impact-card loss-card">
-    <span class="impact-label">TANPA HO–REN–SO</span>
-    <div class="loss-illustration" aria-label="Ilustrasi kerugian operasional">
-      <span class="loss-truck">🚛</span><span class="loss-alert">⚠️</span>
-      <span class="loss-money">💸</span><span class="loss-chart">📉</span>
-      <span class="loss-customer">🏭</span>
-    </div>
-    <h3>Kerugian operasional</h3>
-    <p>Pengiriman terlambat, biaya bertambah, jadwal pelanggan terganggu, dan kepercayaan menurun.</p>
-    <div class="loss-tags"><span>Biaya naik</span><span>SLA terganggu</span><span>Pelanggan kecewa</span></div>
+
+<div class="video-visuals" aria-label="Animasi visual dampak komunikasi dan kerja sama">
+  <div class="visual-stage loss-stage">
+    <svg viewBox="0 0 560 300" role="img" aria-label="Truk mogok, kerugian uang, dan pelanggan terganggu">
+      <defs><linearGradient id="skyLoss" x2="0" y2="1"><stop stop-color="#d8edfc"/><stop offset="1" stop-color="#a9cde8"/></linearGradient></defs>
+      <rect width="560" height="300" rx="20" fill="url(#skyLoss)"/>
+      <path d="M0 220 Q140 195 280 220 T560 215 V300 H0Z" fill="#a9c8b6"/>
+      <path d="M0 250 H560" stroke="#637b8d" stroke-width="55"/><path d="M0 250 H560" stroke="#f4e5a8" stroke-width="4" stroke-dasharray="30 24"/>
+      <g class="visual-truck" transform="translate(110 165)"><rect x="0" y="20" width="145" height="55" rx="8" fill="#547fa6"/><path d="M145 35h42l28 40h-70z" fill="#416987"/><rect x="155" y="42" width="24" height="17" rx="3" fill="#d9efff"/><circle cx="38" cy="80" r="16" fill="#344c60"/><circle cx="174" cy="80" r="16" fill="#344c60"/><circle cx="38" cy="80" r="7" fill="#c9dced"/><circle cx="174" cy="80" r="7" fill="#c9dced"/></g>
+      <g class="visual-alert"><path d="M330 65l38 68h-76z" fill="#efb85e" stroke="#fff" stroke-width="5"/><path d="M330 87v22" stroke="#654b27" stroke-width="7" stroke-linecap="round"/><circle cx="330" cy="120" r="4" fill="#654b27"/></g>
+      <g class="visual-money" transform="translate(405 150)"><circle r="35" fill="#f2c979"/><text y="13" text-anchor="middle" font-size="38" fill="#72562b">＄</text></g>
+      <g class="visual-factory" transform="translate(430 35)"><path d="M0 50V10l28 18V10l30 18V0h25v50z" fill="#769bb8"/><rect x="10" y="50" width="78" height="48" fill="#5c809e"/><rect x="22" y="64" width="15" height="20" fill="#d9edfb"/><rect x="52" y="64" width="15" height="20" fill="#d9edfb"/></g>
+      <path d="M278 178l28-27 15 15 25-36" fill="none" stroke="#bd6872" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" class="loss-chart"/>
+    </svg>
   </div>
-  <div class="impact-card communication-card">
-    <span class="impact-label">DENGAN HO–REN–SO</span>
-    <div class="people-illustration" aria-label="Ilustrasi tim yang saling berkomunikasi">
-      <div class="person person-left"><span>👨🏻‍✈️</span><small>Pengemudi</small></div>
-      <div class="chat-bubble">📱<b>Lapor kondisi</b><i>Lokasi • waktu • kendala</i></div>
-      <div class="person person-right"><span>👩🏻‍💼</span><small>Operasional</small></div>
-      <div class="chat-link">↔</div>
-    </div>
-    <h3>Koordinasi yang efektif</h3>
-    <p>Pengemudi melapor, tim memberi informasi, dan keputusan dibuat bersama untuk mencegah masalah membesar.</p>
-    <div class="loss-tags"><span>Informasi cepat</span><span>Solusi terarah</span><span>Layanan terjaga</span></div>
+  <div class="visual-stage talk-stage">
+    <svg viewBox="0 0 560 300" role="img" aria-label="Pengemudi dan tim operasional saling berkomunikasi">
+      <defs><linearGradient id="skyTalk" x2="0" y2="1"><stop stop-color="#dff1fc"/><stop offset="1" stop-color="#c4e0f1"/></linearGradient></defs>
+      <rect width="560" height="300" rx="20" fill="url(#skyTalk)"/>
+      <circle cx="145" cy="105" r="42" fill="#e7b995"/><path d="M103 101q5-60 83-40l12 38-18-15-12-20q-28 30-65 37" fill="#41566b"/><path d="M82 250q4-100 63-100t65 100" fill="#547fa6"/><rect x="111" y="178" width="70" height="72" rx="16" fill="#6d9fc8"/>
+      <circle cx="414" cy="105" r="42" fill="#d9a982"/><path d="M373 98q8-62 80-43l9 43-19-17-12-20q-28 29-58 37" fill="#594b48"/><path d="M350 250q4-100 64-100t65 100" fill="#7fa9c8"/><rect x="379" y="178" width="70" height="72" rx="16" fill="#88b5d6"/>
+      <g class="talk-phone"><rect x="257" y="120" width="48" height="82" rx="9" fill="#385f80" stroke="#fff" stroke-width="5"/><rect x="264" y="132" width="34" height="54" rx="3" fill="#e8f5fd"/><circle cx="281" cy="194" r="3" fill="#e8f5fd"/></g>
+      <g class="talk-bubble"><path d="M205 42q0-15 16-15h118q16 0 16 15v42q0 16-16 16h-65l-20 18v-18h-33q-16 0-16-16z" fill="#fff" stroke="#8db6d4" stroke-width="4"/><circle cx="250" cy="63" r="7" fill="#6d9fc8"/><circle cx="280" cy="63" r="7" fill="#6d9fc8"/><circle cx="310" cy="63" r="7" fill="#6d9fc8"/></g>
+      <path class="talk-wave" d="M205 155q-35-32-65 0M355 155q35-32 65 0" fill="none" stroke="#5d9ac7" stroke-width="7" stroke-linecap="round"/>
+      <path d="M198 260h164" stroke="#8bb6d4" stroke-width="7" stroke-linecap="round"/>
+    </svg>
   </div>
 </div>
-<div class="progress"><span id="sceneProgress" style="width:14.2%"></span></div><div class="steps"><button class="secondary" onclick="animateScene(-1)">Sebelumnya</button><button onclick="toggleScene()" id="scenePlay">Jeda animasi</button><button class="secondary" onclick="animateScene(0)">Ulangi</button></div>
-<p class="small muted">Perhatikan akibat berantai: keterlambatan diketahui terlambat, pelanggan tidak sempat bersiap, produksi terganggu, biaya perusahaan bertambah, dan kepercayaan pelanggan menurun.</p></div></section>
+<div class="hidden" aria-hidden="true"><span id="sceneTag"></span><span id="sceneTitle"></span><span id="sceneText"></span><div id="truckScene"></div><span id="sceneProgress"></span><button id="scenePlay"></button></div>
+</section>
 <section id="post" class="tab panel hidden"><div class="kicker">Evaluasi akhir</div><h2>Tes Akhir Ho–Ren–So</h2><p class="muted">Gunakan ID karyawan yang sama seperti Tes Awal. Tes ini terdiri dari 10 soal untuk melihat peningkatan pemahaman setelah training.</p><div class="grid"><div><label for="postName">Nama peserta</label><input id="postName" placeholder="Nama lengkap"></div><div><label for="postId">ID Karyawan</label><input id="postId" placeholder="Nomor ID karyawan"></div><div><label for="postTeam">Divisi / Bagian</label><input id="postTeam" placeholder="Contoh: Pengemudi / Operasional"></div></div><div id="postQs"></div><button onclick="grade('post')">Kirim Tes Akhir</button><div id="postResult" class="result hidden"></div></section>
 <section id="hasil" class="tab panel hidden"><div class="kicker">Ringkasan pribadi</div><h2>Hasil belajar saya</h2><p>Nilai yang disimpan pada browser/HP ini. Hasil tersimpan di perangkat yang digunakan dan dapat dilihat kembali melalui menu Hasil Saya.</p><div id="myResults" class="tile">Belum ada hasil tes.</div><button class="secondary" onclick="showTab('pre')">Ke Tes Awal</button><button onclick="showTab('post')">Ke Tes Akhir</button></section>
 
