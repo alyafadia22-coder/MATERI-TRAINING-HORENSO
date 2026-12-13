@@ -1,6 +1,6 @@
 # MATERI TRAINING HORENSO
 
-Website pembelajaran interaktif tentang **Ho–Ren–So (報連相)** untuk konteks perusahaan logistik.
+Website pembelajaran interaktif tentang **Ho–Ren–So (報連相)** untuk konteks perusahaan logistik trucking, dengan fokus ketepatan delivery, kepuasan customer, dan dampak keterlambatan terhadap jadwal produksi customer.
 
 ## Materi
 - **Hō (報告):** melaporkan fakta, hasil, penyimpangan, dan masalah kepada pihak yang bertanggung jawab.
@@ -8,7 +8,7 @@ Website pembelajaran interaktif tentang **Ho–Ren–So (報連相)** untuk kont
 - **Sō (相談):** berkonsultasi sebelum mengambil keputusan yang belum jelas atau di luar kewenangan.
 - Teknik komunikasi: 5W1H, fakta-dampak-tindakan, closed-loop communication, kanal resmi, eskalasi, dan handover.
 - Faktor keberhasilan: waktu, akurasi, penerima yang tepat, kejelasan, budaya aman, SOP, dan kewenangan.
-- Contoh dan simulasi kasus logistik, dampak jika tidak diterapkan, Pre-Test dan Post-Test.
+- Contoh dan simulasi operasional trucking: kendala armada, posisi driver, ETA, koordinasi dispatcher, komunikasi customer, risiko delay delivery, dan dampak ke produksi customer; dampak jika tidak diterapkan; Pre-Test dan Post-Test.
 
 ## Cara menjalankan
 Buka `index.html` atau aktifkan GitHub Pages:
