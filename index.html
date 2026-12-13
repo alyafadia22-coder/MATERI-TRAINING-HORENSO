@@ -121,6 +121,12 @@ footer{background:linear-gradient(120deg,#527fa8,#315d83)!important}
 .impact-scene-1{animation-delay:0s}.impact-scene-2{animation-delay:1s}.impact-scene-3{animation-delay:2s}.impact-scene-4{animation-delay:3s}.impact-scene-5{animation-delay:4s}
 @keyframes impactReveal{0%,12%,100%{opacity:.45;transform:translateY(5px) scale(.97)}5%,10%{opacity:1;transform:translateY(-3px) scale(1.025)}}
 
+
+.communication-illustrations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}
+.communication-illustration{border-radius:18px;overflow:hidden;border:1px solid #c7dcec;box-shadow:0 8px 20px #456b8918;background:#e3f1fb}
+.communication-illustration svg{display:block;width:100%;height:auto}
+@media(max-width:700px){.communication-illustrations{grid-template-columns:1fr}}
+
 </style><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script></head>
 <body>
 <header><nav><div class="brand">HORENSO • SHARING KNOWLEDGE</div><span class="pill">Pembelajaran Interaktif</span></nav>
@@ -128,7 +134,7 @@ footer{background:linear-gradient(120deg,#527fa8,#315d83)!important}
 <main>
 <div class="notice"><b>Petunjuk:</b> Gunakan website ini melalui HP. Kerjakan Tes Awal, pelajari tiga bagian Ho–Ren–So, coba simulasi, lalu kerjakan Tes Akhir.</div>
 <nav class="tabs" aria-label="Menu pembelajaran">
-<button class="active" data-tab="home" onclick="showTab('home')">Beranda</button><button data-tab="pre" onclick="showTab('pre')">Tes Awal</button><button data-tab="materi" onclick="showTab('materi')">Materi HO</button><button data-tab="ren" onclick="showTab('ren')">Materi REN</button><button data-tab="so" onclick="showTab('so')">Materi SO</button><button data-tab="praktik" onclick="showTab('praktik')">Teknik & Praktik</button><button data-tab="dampak" onclick="showTab('dampak')">Dampak & Video</button><button data-tab="komunikasi" onclick="showTab('komunikasi')">Keterampilan Komunikasi</button><button data-tab="post" onclick="showTab('post')">Tes Akhir</button><button data-tab="hasil" onclick="showTab('hasil')">Hasil Saya</button><button data-tab="admin" onclick="showTab('admin')">Admin</button>
+<button class="active" data-tab="home" onclick="showTab('home')">Beranda</button><button data-tab="pre" onclick="showTab('pre')">Tes Awal</button><button data-tab="materi" onclick="showTab('materi')">Materi HO</button><button data-tab="ren" onclick="showTab('ren')">Materi REN</button><button data-tab="so" onclick="showTab('so')">Materi SO</button><button data-tab="praktik" onclick="showTab('praktik')">Teknik & Praktik</button><button data-tab="komunikasi" onclick="showTab('komunikasi')">Keterampilan Komunikasi</button><button data-tab="post" onclick="showTab('post')">Tes Akhir</button><button data-tab="dampak" onclick="showTab('dampak')">Dampak & Video</button><button data-tab="hasil" onclick="showTab('hasil')">Hasil Saya</button><button data-tab="admin" onclick="showTab('admin')">Admin</button>
 </nav>
 <section id="home" class="tab panel"><div class="kicker">Tujuan pelatihan</div><h2>Ho–Ren–So untuk menjaga kinerja perusahaan angkutan truk</h2><p>Perusahaan logistik trucking menjual layanan angkutan yang harus aman, tepat waktu, efisien, dan sesuai komitmen pelanggan. Ho–Ren–So bukan sekadar etika komunikasi, tetapi cara kerja untuk menjaga kelancaran operasi dari penugasan armada sampai pengiriman selesai.</p>
 <div class="grid"><div class="tile"><div class="emoji">🚛</div><h3>Menjaga produktivitas armada</h3><p>Informasi perjalanan yang cepat membantu tim operasional mengurangi unit menganggur, waktu kendaraan tidak beroperasi, keterlambatan penugasan armada, dan ritase yang tidak produktif.</p></div><div class="tile"><div class="emoji">💰</div><h3>Mengendalikan biaya operasional</h3><p>Koordinasi yang tepat mengurangi biaya BBM akibat perjalanan ulang, perjalanan kosong, lembur pengemudi, biaya perbaikan darurat, dan penalti keterlambatan.</p></div><div class="tile"><div class="emoji">📈</div><h3>Menjaga standar layanan dan performa layanan</h3><p>Status pengiriman yang akurat membantu perusahaan memenuhi jadwal penjemputan dan pengiriman, memantau pencapaian standar layanan, dan melakukan pemulihan saat terjadi kendala.</p></div><div class="tile"><div class="emoji">🤝</div><h3>Mempertahankan pelanggan dan kontrak</h3><p>Pelanggan memperoleh informasi yang transparan dan penanganan masalah yang cepat. Kepercayaan, peluang pesanan berulang, volume pengiriman, dan keberlanjutan kontrak lebih terjaga.</p></div><div class="tile"><div class="emoji">🛡️</div><h3>Mengendalikan risiko operasional</h3><p>Laporan insiden, kerusakan kendaraan, kondisi muatan, dan potensi bahaya memungkinkan tindakan sesuai aturan kerja perusahaan sebelum masalah berkembang menjadi kerugian lebih besar.</p></div><div class="tile"><div class="emoji">🏭</div><h3>Menjaga kelancaran bisnis pelanggan</h3><p>Pengiriman yang terkoordinasi membantu pelanggan menerima material sesuai kebutuhan sehingga risiko keterlambatan atau berhentinya produksi dapat ditekan.</p></div></div>
@@ -157,6 +163,37 @@ footer{background:linear-gradient(120deg,#527fa8,#315d83)!important}
 <div class="kicker">Keterampilan komunikasi</div>
 <h2>Komunikasi Asertif, Nonasertif, dan Agresif</h2>
 <p>Dalam pekerjaan operasional trucking, cara menyampaikan informasi sama pentingnya dengan isi informasi. Komunikasi yang baik harus jelas, tegas, tetap menghargai orang lain, dan berfokus pada penyelesaian masalah.</p>
+<div class="communication-illustrations">
+<div class="communication-illustration assertive-art" role="img" aria-label="Ilustrasi dua rekan kerja berdiskusi dengan tenang dan saling mendengarkan">
+<svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg">
+<rect width="320" height="190" rx="18" fill="#e3f1fb"/>
+<circle cx="84" cy="68" r="25" fill="#e5b58f"/><path d="M59 68q2-39 49-31l8 28-13-11-7-13q-17 18-37 27" fill="#455c70"/><path d="M40 169q3-71 44-71t44 71" fill="#5f91b8"/>
+<circle cx="235" cy="68" r="25" fill="#d9a982"/><path d="M210 66q3-38 49-29l7 29-13-11-7-13q-17 18-37 26" fill="#594c48"/><path d="M191 169q3-71 44-71t44 71" fill="#86b4d5"/>
+<path d="M111 48q0-19 20-19h58q20 0 20 19v23q0 18-20 18h-25l-17 13V89h-16q-20 0-20-18z" fill="#fff" stroke="#79a9cb" stroke-width="3"/>
+<path d="M137 56h47" stroke="#6798bc" stroke-width="4" stroke-linecap="round"/><path d="M137 68h31" stroke="#6798bc" stroke-width="4" stroke-linecap="round"/>
+<path d="M118 127q42 25 84 0" fill="none" stroke="#5b9c83" stroke-width="5" stroke-linecap="round"/><path d="M194 121l9 7-10 7" fill="none" stroke="#5b9c83" stroke-width="4" stroke-linecap="round"/>
+</svg></div>
+<div class="communication-illustration nonassertive-art" role="img" aria-label="Ilustrasi pekerja yang ragu menyampaikan masalah">
+<svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg">
+<rect width="320" height="190" rx="18" fill="#f1f0e8"/>
+<circle cx="160" cy="70" r="29" fill="#e5b58f"/><path d="M132 68q3-44 55-31l6 32-14-12-7-13q-19 18-40 24" fill="#455c70"/>
+<path d="M107 184q4-91 53-91t53 91" fill="#9aa9b8"/>
+<path d="M205 34q0-15 16-15h50q16 0 16 15v24q0 15-16 15h-21l-13 12V73h-16q-16 0-16-15z" fill="#fff" stroke="#b5a99a" stroke-width="3"/>
+<circle cx="236" cy="47" r="3.5" fill="#9d927f"/><circle cx="251" cy="47" r="3.5" fill="#9d927f"/><circle cx="266" cy="47" r="3.5" fill="#9d927f"/>
+<path d="M115 118q-18 12-22 31M205 118q18 12 22 31" stroke="#71859a" stroke-width="5" stroke-linecap="round"/>
+<path d="M139 84q21 13 42 0" fill="none" stroke="#b77968" stroke-width="3" stroke-linecap="round"/>
+</svg></div>
+<div class="communication-illustration aggressive-art" role="img" aria-label="Ilustrasi pekerja berbicara dengan nada marah dan menunjuk rekan kerja">
+<svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg">
+<rect width="320" height="190" rx="18" fill="#f9e9e8"/>
+<circle cx="83" cy="74" r="25" fill="#e5b58f"/><path d="M58 70q3-42 49-30l7 29-15-11-8-13q-17 18-37 25" fill="#455c70"/><path d="M39 180q3-75 44-75t44 75" fill="#c66f72"/>
+<circle cx="240" cy="77" r="23" fill="#d9a982"/><path d="M217 73q3-39 45-29l7 28-14-10-7-12q-15 17-33 23" fill="#594c48"/><path d="M199 180q3-73 41-73t41 73" fill="#88a8c1"/>
+<path d="M105 39l14-14 2 17 17-7-9 17 17 6-19 6" fill="none" stroke="#d66d70" stroke-width="5" stroke-linejoin="round"/>
+<path d="M111 90l56-15" stroke="#c66f72" stroke-width="7" stroke-linecap="round"/><path d="M158 67l15 8-12 12" fill="none" stroke="#c66f72" stroke-width="6" stroke-linecap="round"/>
+<path d="M171 36q0-15 16-15h78q16 0 16 15v25q0 15-16 15h-29l-15 13V76h-34q-16 0-16-15z" fill="#fff" stroke="#d88a8a" stroke-width="3"/>
+<path d="M193 44h53" stroke="#c66f72" stroke-width="5" stroke-linecap="round"/><path d="M193 57h36" stroke="#c66f72" stroke-width="5" stroke-linecap="round"/>
+</svg></div>
+</div>
 <div class="grid">
 <div class="tile"><span class="tag">ASERTIF</span><h3>Tegas dan saling menghargai</h3><p>Menyampaikan fakta, kebutuhan, pendapat, atau keberatan secara jujur dan jelas tanpa merendahkan atau mengancam orang lain. Tetap terbuka untuk mendengar dan mencari solusi bersama.</p><p><b>Contoh:</b> “Unit 08 mengalami kendala ban di KM 42. Perkiraan waktu tiba mundur sekitar satu jam. Mohon arahan untuk bantuan teknis atau armada pengganti agar jadwal pelanggan dapat segera disesuaikan.”</p><p><b>Dampak:</b> masalah lebih cepat dipahami, koordinasi berjalan, dan keputusan dapat diambil berdasarkan fakta.</p></div>
 <div class="tile"><span class="tag">NONASERTIF</span><h3>Tidak berani menyampaikan kebutuhan</h3><p>Cenderung diam, menghindari pembicaraan, menyetujui sesuatu meskipun keberatan, atau menahan informasi karena takut disalahkan. Akibatnya, informasi penting bisa terlambat disampaikan.</p><p><b>Contoh:</b> Pengemudi mengetahui truk mengalami masalah, tetapi memilih diam karena takut dimarahi dan berharap kendaraan tetap bisa berjalan.</p><p><b>Dampak:</b> tim operasional terlambat mengetahui masalah, bantuan terlambat disiapkan, dan risiko keterlambatan pengiriman meningkat.</p></div>
