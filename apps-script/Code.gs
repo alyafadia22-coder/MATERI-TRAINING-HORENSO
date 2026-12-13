@@ -55,6 +55,9 @@ function doGet(e) {
       name: String(r[1]), pid: String(r[2]), team: String(r[3]),
       type: String(r[4]), score: Number(r[5]), correct: Number(r[6]), total: Number(r[7])
     }));
+    const payload = JSON.stringify({ ok: true, rows: rows });
+    const callback = String((e && e.parameter && e.parameter.callback) || '');
+    if (callback && /^[A-Za-z_$][0-9A-Za-z_$]*$/.test(callback)) return ContentService.createTextOutput(callback + '(' + payload + ');').setMimeType(ContentService.MimeType.JAVASCRIPT);
     return json_({ ok: true, rows: rows });
   } catch (err) {
     return json_({ ok: false, message: err.message || 'Gagal membaca rekap.' });
